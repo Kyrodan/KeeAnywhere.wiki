@@ -1,0 +1,30 @@
+# What is KeeAnywhere?
+KeeAnywhere is a KeePass plugin that provides access to cloud storage provides (cloud drives) like OneDrive, Dropbox or Google Drive. The main goal is to offer a simple UI while integrating deeply into KeePass. This covers all kind of users: novices, experienced and power users.
+
+Key features:
+* Support for multiple cloud storage providers (OneDrive, Dropbox, Google Drive)
+* Support for multiple accounts for each cloud storage provider
+* Open/Save databases with a feature rich user interface
+* Easy and intuitive configuration
+* Access to cloud stored databases via URL ("Open from URL"/"Save to URL")
+* Full support of recent files list
+* Deep integration into KeePass' core functions (synchroniziation, triggers, scripting, etc.)
+* No need for technical configuration entries in a database
+
+Move on to the [screenshots](Screenshots) page to see KeeAnywhere in action.
+
+# Why another plugin?
+Many so called "sync-plugins" encapsulate the access to cloud drives under the hood: you have to keep a local copy your database and configure a synchronization relationship. While this is at first glance a simple solution it lacks advanced features (especially beacuse of the missing possibility to access a database via a URL). Additionally none of these plugins provide a user interface for picking a database from the cloud drive. So the simple approach leads to the need to read documetation at first.
+
+On the other side there is KeeCloud which offers URL-Style database paths. While also missing a database picker user interface this plugin integrates well in KeePass' core functions. But to configure this plugin a technical knowledge is assumed. Therefore this plugin is hardly usable for not so experienced users and fully lacks multi-account support.
+
+# What is the current state?
+The current state is **ALPHA** which means this project is in a very early phase and not production ready. A spike to show the vision is already done and everyone can take a look at it. Under the hood - the source code - a lot of work still need to be done. 
+
+# How can I contribute?
+Everyone is invited to contribute - every help is welcome.
+
+How can **you** help:
+* You are a user? Test, test, test and write bug reports.
+* You have an idea? File a feature request.
+* You can code? Read the [code guidelines](SourceCodeGuidelines), fork the respository, complete a feature request/fix a bug and create a pull request.
