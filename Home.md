@@ -19,7 +19,7 @@ KeeAnywhere is **not** another synchronization plugin. KeePass itself provides m
 # Why another plugin?
 Many so called "sync-plugins" encapsulate the access to cloud drives under the hood: you have to keep a local copy your database and configure a synchronization relationship. While this is at first glance a simple solution it lacks advanced features (especially beacuse of the missing possibility to access a database via a URL). Additionally none of these plugins provide a user interface for picking a database from the cloud drive. So the simple approach leads to the need to read documetation at first.
 
-On the other side there is KeeCloud which offers URL-Style database paths. While also missing a database picker user interface this plugin integrates well in KeePass' core functions. But to configure this plugin a technical knowledge is assumed. Therefore this plugin is hardly usable for not so experienced users and fully lacks multi-account support.
+On the other side there is KeeCloud which offers URL-Style database paths. While also missing a database picker user interface this plugin integrates well in KeePass' core functions. But to configure this plugin a technical knowledge is assumed. Therefore this plugin is hardly usable for not so experienced users and lacks full multi-account support.
 
 # What is the current state?
 The current state is **ALPHA** which means this project is in a very early phase and not production ready. A spike to show the vision is already done and everyone can take a look at it. Under the hood - the source code - a lot of work still need to be done. Currently only OneDrive is provided - others follow when the code base is stable.
