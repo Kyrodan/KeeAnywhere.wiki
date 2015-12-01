@@ -19,7 +19,7 @@ Many so called "sync-plugins" encapsulate the access to cloud drives under the h
 On the other side there is KeeCloud which offers URL-Style database paths. While also missing a database picker user interface this plugin integrates well in KeePass' core functions. But to configure this plugin a technical knowledge is assumed. Therefore this plugin is hardly usable for not so experienced users and fully lacks multi-account support.
 
 # What is the current state?
-The current state is **ALPHA** which means this project is in a very early phase and not production ready. A spike to show the vision is already done and everyone can take a look at it. Under the hood - the source code - a lot of work still need to be done. 
+The current state is **ALPHA** which means this project is in a very early phase and not production ready. A spike to show the vision is already done and everyone can take a look at it. Under the hood - the source code - a lot of work still need to be done. Currently only OneDrive is provided - others follow when the code base is stable.
 
 # How can I contribute?
 Everyone is invited to contribute - every help is welcome.
