@@ -13,6 +13,9 @@ Key features:
 
 Move on to the [screenshots](Screenshots) page to see KeeAnywhere in action.
 
+# What is KeeAnywhere **not**?
+KeeAnywhere is **not** another synchronization plugin. KeePass itself provides many ways of synchronization so this topic is out of scope. In my opinion the user does not want synchronization in first place: the user wants a simple access to his databases in the cloud. Advanced users may request disconnected (offline) access to his databases (with later syncing to the cloud) or have demand for a database backup strategy: these are topics I keep in mind and resepct in ongoing development. The vision is to create THE ULTIMATE CLOUD PLUGIN for KeePass.
+
 # Why another plugin?
 Many so called "sync-plugins" encapsulate the access to cloud drives under the hood: you have to keep a local copy your database and configure a synchronization relationship. While this is at first glance a simple solution it lacks advanced features (especially beacuse of the missing possibility to access a database via a URL). Additionally none of these plugins provide a user interface for picking a database from the cloud drive. So the simple approach leads to the need to read documetation at first.
 
