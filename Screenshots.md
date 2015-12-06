@@ -1,1 +1,4 @@
-Here are some screenshots.
+# Opening a database
+
+
+# Configuring KeeAnywhere
