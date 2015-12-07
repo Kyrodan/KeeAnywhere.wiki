@@ -10,6 +10,7 @@ Key features:
 * Full support of recent files list
 * Deep integration into KeePass' core functions (synchroniziation, triggers, scripting, etc.)
 * No need for technical configuration entries in a database
+* No need to have cloud storage provider's native client be installed
 
 Move on to the [screenshots](Screenshots) page to see KeeAnywhere in action.
 
@@ -22,6 +23,11 @@ KeeAnywhere is **not** another synchronization plugin. KeePass itself provides m
 Many so called "sync-plugins" encapsulate the access to cloud drives under the hood: you have to keep a local copy your database and configure a synchronization relationship. While this is at first glance a simple solution it lacks advanced features (especially beacuse of the missing possibility to access a database via a URL). Additionally none of these plugins provide a user interface for picking a database from the cloud drive. So the simple approach leads to the need to read documentation at first.
 
 On the other side there is KeeCloud which offers URL-Style database paths. While also missing a database picker user interface this plugin integrates well in KeePass' core functions. But to configure this plugin a technical knowledge is assumed. Therefore this plugin is hardly usable for not so experienced users and lacks full multi-account support.
+
+# Why not use the native client's folders directly in KeePass without a plugin?
+Modern cloud drives are more than just a simple file storage. Many of them provide file versioning and backups. The way KeePass standalone handles file integrity compromises these goals: it is creating a temporary file, deleting the original (production) and renaming the temporary file to the new production file. This is called "transacted file writes" and can be configured in options. While this is a very good behavior for any kind of non-versioning file systems, it is suboptimal for modern cloud drives.
+
+Additionally most of the cloud provider's native clients do not support multiple accounts.
 
 # What is the current state?
 The current state is **ALPHA** which means this project is in a very early phase and not production ready. A spike to show the vision is already done and everyone can take a look at it. Under the hood - the source code - a lot of work still need to be done. Currently only OneDrive is provided - others follow when the code base is stable.
