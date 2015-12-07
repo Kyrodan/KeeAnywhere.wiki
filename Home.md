@@ -1,5 +1,5 @@
 # What is KeeAnywhere?
-KeeAnywhere is a KeePass 2.x plugin that provides access to cloud storage providers (cloud drives) like OneDrive, Dropbox or Google Drive. The main goal is to offer a simple UI while integrating deeply into KeePass. This covers all kind of users: novices, experienced and power users.
+KeeAnywhere is a KeePass 2.x plugin (> 2.30, upcoming in early 2016) that provides access to cloud storage providers (cloud drives) like OneDrive, Dropbox or Google Drive. The main goal is to offer a simple UI while integrating deeply into KeePass. This covers all kind of users: novices, experienced and power users.
 
 Key features:
 * Support for multiple cloud storage providers (OneDrive, Dropbox, Google Drive)
