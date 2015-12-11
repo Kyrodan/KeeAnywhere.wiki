@@ -1,1 +1,25 @@
-TBD
+## General rules
+Source code contribution is welcome. Please keep in mind that this project has a vision and that your contribution should fit to this. It would be the best to talk about new ideas first (creating a new issue).
+
+Please follow these rules:
+
+1. Take a look at the list of "blacklistet features"
+2. Take a look at the issues, maybe your idea is already discussed
+3. Fork the repository and create a pull request
+4. At least I will decide, whether your pull request is accepted - therefore please discuss your ideas first. If I don't integrate your code you can use the whole source code for your own project. It's licensed under the MIT license.
+
+Blacklistet features are:
+
+* Saving provider credentials in a KeePass database
+* Cloud Storage Providers where I have to pay for the usage of KeeAnywhere (traffic, developer account, etc.). Example: iCloud is payed by traffic.
+
+## New Cloud Storage Provider
+If you like to implement a new provider, please use the official SDK at first choice. I prefer all dependencies as NuGet packages from the official NuGet.org site. 
+
+Keep in mind that simplicity for the user is the highest goal. So avoid complicated dialogs, the need to write documentation etc.
+
+If an app registration is required (like for OAuth2 authentication) please keep in mind that I need the possibility to get an app key by myself. Providers for which I have to pay for traffic, a developer account oder something like this is not acceptable (this project is developed in my spare time).
+
+**Never** commit production keys/secrets. Always use temporary keys for development - the production keys are kept secret by me.
+
+
