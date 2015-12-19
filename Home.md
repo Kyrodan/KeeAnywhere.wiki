@@ -30,7 +30,12 @@ Modern cloud drives are more than just a simple file storage. Many of them provi
 Additionally most of the cloud provider's native clients do not support multiple accounts.
 
 # What is the current state?
-The current state is **ALPHA** which means this project is in a very early phase and not production ready. A spike to show the vision is already done and everyone can take a look at it. Under the hood - the source code - a lot of work still need to be done. Currently only OneDrive is provided - others follow when the code base is stable.
+This project is in very early state and **NOT** production ready. It depends on unreleased KeePass functions which are only available in snapshot builds. KeePass 2.31 is planned to be released in erly 2016. After this, KeeAnywhere 1.0 will be released contemporary.
+
+Supported Providers:
+* Dropbox
+* Google Drive
+* OneDrive
 
 # How can I contribute?
 Everyone is invited to contribute - every help is welcome.
