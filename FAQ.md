@@ -12,4 +12,4 @@ Modern cloud drives are more than just a simple file storage. Many of them provi
 Additionally most of the cloud provider's native clients do not support multiple accounts.
 
 # How can I contribute?
-Everyone is invited to (contribute)[Contributing] - every help is welcome.
+Everyone is invited to [contribute](Contributing) - every help is welcome.
