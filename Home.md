@@ -17,7 +17,7 @@ KeeAnywhere is a KeePass 2.x plugin (2.31 or newer) that provides access to clou
 * No need for technical configuration entries in a database
 * No need to have cloud storage provider's native client be installed
 
-# Supported Providers
+## Supported Providers
 * Dropbox
 * Google Drive
 * OneDrive
