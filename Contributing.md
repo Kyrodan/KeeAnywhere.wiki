@@ -6,7 +6,7 @@ How can **you** help:
 * You have an idea? File a feature request (pleas take a look at the Blacklisted Features first).
 * You can code? Read the next section, fork the respository, complete a feature request/fix a bug and create a pull request.
 
-# Blacklistet Features 
+# Blacklisted Features 
 * Saving provider credentials in a KeePass database
 * Cloud Storage Providers where I have to pay for the usage of KeeAnywhere (traffic, developer account, etc.). Example: iCloud is payed by traffic.
 
