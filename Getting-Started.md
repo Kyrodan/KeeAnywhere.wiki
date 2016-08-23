@@ -7,7 +7,7 @@
 # Installation
 
 ## Manual Installation
-The standard-way of installing KeePass plugins is to place them in KeePass's Plugin folder under `C:\Program Files (x86)\KeePass Password Safe 2\plugins`. Download the PLGX-File and copy it to that folder.
+The standard-way of installing KeePass plugins is to place them in KeePass's Plugin folder under `C:\Program Files (x86)\KeePass Password Safe 2\plugins`. [Download the PLGX-File](https://github.com/Kyrodan/KeeAnywhere/releases/latest) and copy it to that folder.
 
 _Remarks:_ The preferred distribution is the PLGX-File. The ZIP-File is only needed for special cases. If you have demand for it you have to unpack the downloaded file in the plugins folder under `C:\Program Files (x86)\KeePass Password Safe 2\plugins` first.
 
@@ -42,6 +42,9 @@ Options:
 * `Windows Credential Manager` (_deprecated_) stores account details in the credential manager of your current computer. Secrets are encrypted and can only be accessed by the currently logged in user. This option is deprecated since Version 1.3.0 and cannot be used anymore: It has limitations in the length of stored secrets which gets exceeded by some providers.
 
 ## Open Database by URL
+All accessible databases can be opened by its special URL. This URL can be determined e.g. via `Open from Cloud Drive...` dialog. It can be used widely in KeePass for e.g. Synchronisation, Triggers, Open URL, etc.
+
+Details of this URL-Schema can be found [here](URL Specification).
 
 ## Rename an Account
 
