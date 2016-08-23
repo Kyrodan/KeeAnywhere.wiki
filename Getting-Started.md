@@ -48,11 +48,17 @@ Details of this URL-Schema can be found [here](URL Specification).
 
 ## Rename an Account
 Steps to rename an account:
+
 1. go to `Tools - KeeAnywhere Settings...`
+
 2. select an account by single-click
+
 3. single-click this selected account again (like in Windows Explorer). Be not too fast - it should not be recorgnized as double-click.
+
 4. The account name changes to an input field
+
 5. Type your changes
+
 6. Press <Enter> to save changes; Press <Esc> to cancel changes.
 
 ## Synchronization
