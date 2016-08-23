@@ -42,10 +42,18 @@ Options:
 * `Windows Credential Manager` (_deprecated_) stores account details in the credential manager of your current computer. Secrets are encrypted and can only be accessed by the currently logged in user. This option is deprecated since Version 1.3.0 and cannot be used anymore: It has limitations in the length of stored secrets which gets exceeded by some providers.
 
 ## Open Database by URL
-All accessible databases can be opened by its special URL. This URL can be determined e.g. via `Open from Cloud Drive...` dialog. It can be used widely in KeePass for e.g. Synchronisation, Triggers, Open URL, etc.
+All accessible databases can be opened by its special URL. This URL can be determined e.g. via `Open from Cloud Drive...` dialog. It can be used widely in KeePass for e.g. Synchronisation, Triggers, Open URL, etc. You do not need to provide Username and Password if possible - just leave these fields blank.
 
 Details of this URL-Schema can be found [here](URL Specification).
 
 ## Rename an Account
+Steps to rename an account:
+1. go to `Tools - KeeAnywhere Settings...`
+2. select an account by single-click
+3. single-click this selected account again (like in Windows Explorer). Be not too fast - it should not be recorgnized as double-click.
+4. The account name changes to an input field
+5. Type your changes
+6. Press <Enter> to save changes; Press <Esc> to cancel changes.
 
 ## Synchronization
+If you like to synchonize two databases in different locations, you can synchronize these two databases. This works with KeePass built-in functions and is described in details [here](http://keepass.info/help/v2/sync.html)
