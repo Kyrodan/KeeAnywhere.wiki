@@ -1,18 +1,42 @@
+**Content:**
+* [Installation](#installation)
+* [Verify correct installation](#verify-correct-installation)
+* [Usage](#usage)
+* [Advanced Topics](#advanced-topics)
+
 # Installation
-- If you downloaded the `zip` file, unpack the downloaded file in the Plugins folder under the same folder as Keepass.exe.
-- If you downloaded the `plgx` file, just put the file in the Plugins folder.
+
+## Manual Installation
+The standard-way of installing KeePass plugins is to place them in KeePass's Plugin folder under `C:\Program Files (x86)\KeePass Password Safe 2\plugins`. Download the PLGX-File and copy it to that folder.
+
+_Remarks:_ The preferred distribution is the PLGX-File. The ZIP-File is only needed for special cases. If you have demand for it you have to unpack the downloaded file in the plugins folder under `C:\Program Files (x86)\KeePass Password Safe 2\plugins` first.
+
+## Automatic Installation using Chocolatey
+[Chocolatey](http://chocolatey.org/) is a package manager for Windows. To install KeeAnywhere (and KeePass, if not present) just type `choco install keepass-plugin-keeanywhere` in a command shell. 
+
+
+# Verify correct installation
+After installation please start KeePass. It now compiles KeeAnyehere. If it fails, an error occurs. In this case please follow (Troubleshooting)[Troubleshooting]. 
+
+Verify that all of the bullet points are met:
+* Under `Tools - Plugins...` and entry for KeeAnywhere exists
+* The menu entry `Tools - KeeAnywhere Settings...` exists
+* The menu entry `File - Open - Open from Cloud Drive...` exists
+
 
 # Usage
-If the plugin is in the right folder, the File -> Open menu should contain an additional item: **`Open From Cloud Drive`**. 
 
-The first time you use the plugin you will be asked to add your cloud account to **KeeAnywhere** settings.
+## Add Account
+The first time you use the plugin you will be asked to add your cloud account. Go to `Tools - KeeAnywhere Settings...`. In this dialog click on `Add...` and chose your Cloud Provider from the drop-down list. Follow the instructions on the screen until the creation dialog closes automatically. A new Account should now have been created in the accounts list.
 
-After adding your account, you can choose your **`.kdbx`** file from your cloud storage.
+## Open Database from Cloud Drive
+After adding your first account, you can choose your Database from your cloud storage: click on `File - Open from Cloud Drive...`. In this dialog browse through your cloud drives and select your database to open. 
 
 # Advanced topics
 ## Which Account Storage Location should I choose?
-- `Windows Credential Manager` setting stores the cloud account information in the credential manager of your current computer.
-- `KeePass Configuration` setting stores this information in the `KeePass.config.xml` file.
+* `Local User Secure Store` setting stores the cloud account information in the credential manager of your current computer.
+* `KeePass Configuration` setting stores this information in the `KeePass.config.xml` file. **All secrets (like are stored in clear text (enencrypted). **
+* `Windows Credential Manager` setting stores the cloud account information in the credential manager of your current computer. This option is deprecated since Version 1.3.0 and cannot be used anymore.
 
 The cloud account information doesn't contain your password. Just an authorization key that is given when you allow the KeeAnywhere to access your cloud storage.
 ## Rename an Account
