@@ -41,6 +41,8 @@ Options:
 * `KeePass Configuration` stores account details in `KeePass.config.xml` file. This option is dedicated to "portable solutions" (= without the need to install KeeAnywhere on your computer). **All secrets are stored in clear text (unencrypted). Keep this in mind if you share your `KeePass.config.xml`**
 * `Windows Credential Manager` (_deprecated_) stores account details in the credential manager of your current computer. Secrets are encrypted and can only be accessed by the currently logged in user. This option is deprecated since Version 1.3.0 and cannot be used anymore: It has limitations in the length of stored secrets which gets exceeded by some providers.
 
+## Open Database by URL
 
 ## Rename an Account
+
 ## Synchronization
