@@ -1,10 +1,10 @@
 KeeAnywhere is a KeePass 2.x plugin (2.31 or newer) that provides access to cloud storage providers (cloud drives). The main goal is to offer a simple UI while integrating deeply into KeePass. This covers all kind of users: novices, experienced and power users.
 
 ## Documentation
-* [Download](https://github.com/Kyrodan/KeeAnywhere/releases)
 * [Getting Started](Getting-Started)
 * [FAQ](FAQ)
 * [Contributing](Contributing)
+* [Donate](https://github.com/Kyrodan/KeeAnywhere/blob/develop/README.md)
 
 ## Key features
 * Support for multiple cloud storage providers
