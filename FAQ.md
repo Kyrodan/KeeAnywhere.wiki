@@ -11,5 +11,12 @@ Modern cloud drives are more than just a simple file storage. Many of them provi
 
 Additionally most of the cloud provider's native clients do not support multiple accounts.
 
+# What is the difference between `Dropbox` and `Dropbox-Restricted`
+From KeeAnywhere's perspective Dropbox can be accessed in two modes: `Full Access` and `App`.
+`Full Access` means, that KeeAnywhere can read and write to your complete Dropbox (even other Appfolders).
+`App` means, that KeeAnywhere can only read and write from and to it's own Appfolder within your Dropbox. With this option the access is restricted to it's own data only and does not affect other data stored in your Dropbox.
+
+*Remarks:* If you use another client (e.g. KeePass2Android on your smartphone) that also uses the restricted `App` mode, KeeAnywhere cannot read it's data in restricted mode - you have to create an (unrestricted) Dropbox account.
+
 # How can I contribute?
 Everyone is invited to [contribute](Contributing) - every help is welcome.
