@@ -61,5 +61,8 @@ Steps to rename an account:
 
 6. Press <Enter> to save changes; Press <Esc> to cancel changes.
 
+## Using a Proxy
+KeeAnywhere supports KeePass's Proxy settings. Go to `Tools - Options...`, select `Advanced` tab und click on `Proxy...` in the lower right corner. Here you can set your proxy settings which are also used by KeeAnywhere.
+
 ## Synchronization
 If you like to synchonize two databases in different locations, you can synchronize these two databases. This works with KeePass built-in functions and is described in details [here](http://keepass.info/help/v2/sync.html)
