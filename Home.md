@@ -16,6 +16,7 @@ KeeAnywhere is a KeePass 2.x plugin (2.31 or newer) that provides access to clou
 * Deep integration into KeePass' core functions (synchroniziation, triggers, scripting, etc.)
 * No need for technical configuration entries in a database
 * No need to have cloud storage provider's native client be installed
+* Proxy support
 
 ## Supported Providers
 * Amazon Drive
