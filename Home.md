@@ -4,7 +4,7 @@ KeeAnywhere is a KeePass 2.x plugin (2.31 or newer) that provides access to clou
 * [Getting Started](Getting-Started)
 * [FAQ](FAQ)
 * [Contributing](Contributing)
-* [Donate](https://github.com/Kyrodan/KeeAnywhere/blob/develop/DONATE.md)
+* [Donate](https://github.com/Kyrodan/KeeAnywhere/blob/DONATE.md)
 
 ## Key features
 * Support for multiple cloud storage providers
