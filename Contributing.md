@@ -5,7 +5,7 @@ How can **you** help:
 * You are a user? Test, test, test and write bug reports.
 * You have an idea? File a feature request (pleas take a look at the Blacklisted Features first).
 * You can code? Read the next section, fork the respository, complete a feature request/fix a bug and create a pull request.
-* You like KeeAnywhere and are willing to spend some money: [Donate](https://github.com/Kyrodan/KeeAnywhere/blob/develop/DONATE.md)
+* You like KeeAnywhere and are willing to spend some money: [Donate](https://github.com/Kyrodan/KeeAnywhere/blob/master/DONATE.md)
 
 
 # Blacklisted Features 
