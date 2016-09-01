@@ -19,7 +19,7 @@ KeeAnywhere is a KeePass 2.x plugin (2.31 or newer) that provides access to clou
 * Proxy support
 
 ## Supported Providers
-* Amazon Drive
+* ~~Amazon Drive~~ (not released due to denied App Approval from Amazon)
 * Amazon AWS S3
 * Box
 * Dropbox
