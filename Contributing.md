@@ -10,7 +10,10 @@ How can **you** help:
 
 # Blacklisted Features 
 * Saving provider credentials in a KeePass database
-* Cloud Storage Providers where I have to pay for the usage of KeeAnywhere (traffic, developer account, etc.). Example: iCloud is payed by traffic.
+* Cloud Storage Providers where I have to pay for the usage of KeeAnywhere (traffic, developer account, etc.).
+* Support for Private Cloud solutions (for which I have to manage my own instance)
+* All Providers that already support WebDav: KeePass natively supports WebDav (without File Picker, I know :-))
+Especially `OwnCloud` and `Pydio` both are covered by the last two topics.
 
 # Source Code Contribution
 Source code contribution is welcome. Please keep in mind that this project has a vision and that your contribution should fit to this. It would be the best to talk about new ideas first (creating a new issue).
