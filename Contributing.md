@@ -13,6 +13,7 @@ How can **you** help:
 * Cloud Storage Providers where I have to pay for the usage of KeeAnywhere (traffic, developer account, etc.).
 * Support for Private Cloud solutions (for which I have to manage my own instance)
 * All Providers that already support WebDav: KeePass natively supports WebDav (without File Picker, I know :-))
+
 Especially `OwnCloud` and `Pydio` both are covered by the last two topics.
 
 # Source Code Contribution
