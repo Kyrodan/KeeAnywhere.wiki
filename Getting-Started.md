@@ -16,7 +16,7 @@ _Remarks:_ The preferred distribution is the PLGX-File. The ZIP-File is only nee
 
 
 # Verify correct installation
-After installation please start KeePass. It now compiles KeeAnyehere. If it fails, an error occurs. In this case please follow [Troubleshooting](Troubleshooting). 
+After installation please start KeePass. It now compiles KeeAnywhere. If it fails, an error occurs. In this case please follow [Troubleshooting](Troubleshooting). 
 
 Verify that all conditions are met:
 * Under `Tools - Plugins...` and entry for KeeAnywhere exists
