@@ -38,7 +38,7 @@ KeeAnywhere has several options where to store account details. These details **
 
 Options:
 * `Local User Secure Store` (_default_) stores account details in `%LOCALAPPDATA%\KeePass\KeeAnywhere.Accounts.json`. All secrets are encrypted and can only be accessed by the currently logged in user (like in `Windows Credential Manager` but without limitations in length).
-* `KeePass Configuration` stores account details in `KeePass.config.xml` file. This option is dedicated to "portable solutions" (= without the need to install KeeAnywhere on your computer). **All secrets are stored in clear text (unencrypted). Keep this in mind if you share your `KeePass.config.xml`**
+* `KeePass Configuration` stores account details in `KeePass.config.xml` file. This option is dedicated to "portable solutions" (= without the need to install KeeAnywhere on your computer). If you connect KeeAnywhere to a cloud provider, a token (a kind of secret) is issued by the cloud provider which - in conjunction with a secret App-ID is used to access your cloud storage. This secret is **not** your password. But: **All tokens are stored in clear text (unencrypted). Keep this in mind if you share your `KeePass.config.xml`.** This is a trade-off-decision between simple usability and lower security.
 * `Windows Credential Manager` (_deprecated_) stores account details in the credential manager of your current computer. Secrets are encrypted and can only be accessed by the currently logged in user. This option is deprecated since Version 1.3.0 and cannot be used anymore: It has limitations in the length of stored secrets which gets exceeded by some providers.
 
 ## Open Database by URL
