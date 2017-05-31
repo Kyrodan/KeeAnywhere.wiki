@@ -28,6 +28,7 @@ KeeAnywhere is a KeePass 2.x plugin (2.35 or newer) that provides access to clou
 * Box
 * Dropbox
 * Google Drive
+* HiDrive
 * hubiC
 * OneDrive
 
