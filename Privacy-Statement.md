@@ -1,0 +1,1 @@
+KeeAnywhere respects your privacy.
