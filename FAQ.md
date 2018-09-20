@@ -18,5 +18,8 @@ From KeeAnywhere's perspective Dropbox can be accessed in two modes: `Full Acces
 
 *Remarks:* If you use another client (e.g. KeePass2Android on your smartphone) that also uses the restricted `App` mode, KeeAnywhere cannot read it's data in restricted mode - you have to use an (unrestricted) Dropbox account in at least one of these Apps.
 
+# Does KeeAnywhere works with portable KeePass (without installation)
+Yes! Starting with version 1.5.0 KeeAnywhere can be used portable. All settings are stored beside KeePass.exe.
+
 # How can I contribute?
 Everyone is invited to [contribute](Contributing) - every help is welcome.
