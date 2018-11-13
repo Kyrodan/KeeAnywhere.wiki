@@ -18,7 +18,7 @@ Options:
 # Open Database by URL
 All accessible databases can be opened by its special URL. This URL can be determined e.g. via `Open from Cloud Drive...` dialog. It can be used widely in KeePass for e.g. Synchronisation, Triggers, Open URL, etc. You do not need to provide Username and Password if possible - just leave these fields blank.
 
-Details of this URL-Schema can be found [here](URL Specification).
+Details of this URL-Schema can be found [here](https://github.com/Kyrodan/KeeAnywhere/wiki/URL-Specification).
 
 # Rename an Account
 Steps to rename an account:
