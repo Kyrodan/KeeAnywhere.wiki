@@ -27,7 +27,7 @@ Steps to rename an account:
 
 2. select an account by single-click
 
-3. single-click this selected account again (like in Windows Explorer). Be not too fast - it should not be recorgnized as double-click.
+3. single-click this selected account again (like in Windows Explorer). Do not be too fast - it will not be recognized as double-click.
 
 4. The account name changes to an input field
 
