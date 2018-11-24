@@ -18,20 +18,20 @@ A twelve hour Lambda Deep Dive course is highly recommended.
 
 A Ten Hour IAM course should be enough to ensure a sufficient knowledge of high level access control.  
 
-#### FY 2019
+### FY 2019
 
-##### Phase 1: Cloud Formation Engine Training/expertise assessment. (Q1)
+#### Phase 1: Cloud Formation Engine Training/expertise assessment. (Q1)
 
 In Q1 a focus on training in the Cloud Formation Engine and an overview of application to run in cloud should be the first step in this endeavor. Although automation is definitely achievable, this is a daunting task. WIM Sysops personnel will need to achieve a mastery of multiple AWS services and components to complete this project.
 
-##### Phase 2: High level CLI account creation and low level component automation. (Q2 until complete) 
+#### Phase 2: High level CLI account creation and low level component automation. (Q2 until complete) 
 
 Rather tan taking atop top down or bottom up approach to to Automation, working from both ends are recommended. In this method Sysops personnel can revise upper level permissions and architecture to accommodate services as WIM requires. This should mitigate wasted effort in Lambda function development in basic tasks and inform decisions at the initial architecture. At the top level Account creation via the the CLI and VPC from scratch creation should be sorted. 
 
-###### High level
+##### High level
 
 At the top level Account creation via the the CLI and VPC from scratch creation should be sorted. 
 
-###### Low Level
+##### Low Level
 
 CLI creation of S3, EC2, RDS. 
