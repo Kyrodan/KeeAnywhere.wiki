@@ -10,8 +10,10 @@ The standard-way of installing KeePass plugins is to place them in KeePass's Plu
 
 _Remarks:_ The preferred distribution is the PLGX-File. The ZIP-File is only needed for special cases. If you have demand for it you have to unpack the downloaded file in the plugins folder under `C:\Program Files (x86)\KeePass Password Safe 2\plugins` first.
 
-## Automatic Installation using Chocolatey
+## Automatic Installation using Chocolatey/Scoop
 [Chocolatey](http://chocolatey.org/) is a package manager for Windows. To install KeeAnywhere (and KeePass, if not present) just type `choco install keepass-plugin-keeanywhere` in a command shell. 
+
+[Scoop](https://scoop.sh/) is an [alternative to Chocolatey](https://github.com/lukesampson/scoop/wiki/Chocolatey-Comparison) on Windows. To install KeeAnywhere with Scoop, type `scoop install keepass-plugin-keeanywhere` in PowerShell. 
 
 
 # Verify correct installation
