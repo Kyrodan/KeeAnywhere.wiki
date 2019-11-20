@@ -1,3 +1,5 @@
+> Outdated content: use https://keeanywhere.de for new reference
+
 ## Proxy settings not working
 For registering an account, KeeAnywhere embeds Internet Explorer in the authorization window. So you have to manage system proxy settings (in Control Panel - Internetoptions), too.
 
