@@ -1,3 +1,5 @@
+> Outdated content: use https://keeanywhere.de for new reference
+
 **Content:**
 * [Which Account Storage Location should I choose?](#which-account-storage-location-should-i-choose)
 * [Open Database by URL](#open-database-by-url)
