@@ -1,3 +1,5 @@
+> Outdated content: use https://keeanywhere.de for new reference
+
 # How can I contribute?
 Everyone is invited to contribute - every help is welcome.
 
