@@ -1,3 +1,5 @@
+> Outdated content: use https://keeanywhere.de for new reference
+
 **Content:**
 * [Installation](#installation)
 * [Verify correct installation](#verify-correct-installation)
