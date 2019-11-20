@@ -1,3 +1,5 @@
+> Outdated content: use https://keeanywhere.de for new reference
+
 KeeAnywhere URL's follow this sepcification:
 
 `{provider}:///{accountname}/{path_to_database}` 
