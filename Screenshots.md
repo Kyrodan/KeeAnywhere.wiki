@@ -1,3 +1,5 @@
+> Outdated content: use https://keeanywhere.de for new reference
+
 # Opening a database
 ![Teaser](https://github.com/Kyrodan/KeeAnywhere/blob/master/doc/screenshots/KeeAnywhere_Teaser.png)
 
